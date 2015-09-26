@@ -47,9 +47,9 @@ Volleywrap is a wrapper around Google's Volley HTTP library.
     end
 
    def api_method
-    client.post("/endpoint.json") do |result|
+      client.post("/endpoint.json") do |result|
 
-    end
+      end
    end
 
 

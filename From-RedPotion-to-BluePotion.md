@@ -59,7 +59,7 @@ Volleywrap is a wrapper around Google's Volley HTTP library.
 
 You may be used to AFMotion's automatic handling of JSON. We don't have it on Android (yet).
 
-Use Moran. It comes with BluePotion.
+Use Moran (by Darin Wilson). It comes with BluePotion.
 
 ```ruby
 

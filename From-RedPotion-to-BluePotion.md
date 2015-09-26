@@ -1,5 +1,15 @@
 This page will serve to help RedPotion developers write their app in BluePotion.
 
+
+Compile lib directory
+Rubymotion doesn't do this by default
+Add
+```ruby
+app.files += Dir.glob("lib/**")
+```
+
+To Rakefile in the config section
+
 UI Components
 
 ```ruby

@@ -85,7 +85,7 @@ RedAlert is an iOS RubyMotion Gem by Gant Laborde (@GantMan). A similar interfac
   rmq.app.alert(title: "Error",
     message: "Not enough jet fuel to make re-entry",
     positive_button: "Eject, eject!",
-    negative_button: nil) do |button_text, input_text|
+    negative_button: nil) do |input_text|
      # ...
 
     end

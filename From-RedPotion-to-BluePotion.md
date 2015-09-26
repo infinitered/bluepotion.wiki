@@ -69,4 +69,6 @@ Use Moran. It comes with BluePotion.
 
     end
 
+    # if you need to generate JSON use Moran.generate
+
 ```

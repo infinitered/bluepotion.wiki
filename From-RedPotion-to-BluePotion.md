@@ -1,7 +1,7 @@
 This page will serve to help RedPotion developers write their app in BluePotion.
 
 
-Compile lib directory
+**Compile lib directory**
 
 Rubymotion doesn't do this by default
 
@@ -12,7 +12,7 @@ app.files += Dir.glob("lib/**")
 
 To Rakefile in the config section
 
-UI Components
+**UI Components**
 
 ```ruby
   Label = Android::Widget::TextView
@@ -27,6 +27,30 @@ UI Components
 
 Use Potion::<thing> where <thing> is one of the things before = up there to get your components for #append.
 
-AFMotion -> Volley_Wrap
+**AFMotion -> Volley_Wrap**
 
 Volleywrap is a wrapper around Google's Volley HTTP library.
+
+```ruby
+
+    def context
+        getApplicationContext
+    end
+
+    def client
+        @client ||= VW::SessionClient.new(context, endpoint)
+        @client
+    end
+
+    def endpoint
+      "https://example.com/api/v1"
+    end
+
+   def api_method
+    client.post("/endpoint.json") do |result|
+
+    end
+   end
+
+
+```

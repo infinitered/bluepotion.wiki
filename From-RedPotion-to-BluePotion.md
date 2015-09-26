@@ -54,3 +54,19 @@ Volleywrap is a wrapper around Google's Volley HTTP library.
 
 
 ```
+
+**JSON**
+
+You may be used to AFMotion's automatic handling of JSON. We don't have it on Android (yet).
+
+Use Moran. It comes with BluePotion.
+
+```ruby
+
+    client.post("/endpoint.json") do |result|
+
+       hash = Moran.parse(result.body)
+
+    end
+
+```

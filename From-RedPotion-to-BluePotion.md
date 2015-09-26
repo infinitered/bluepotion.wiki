@@ -1,5 +1,16 @@
 This page will serve to help RedPotion developers write their app in BluePotion.
 
-UI Component Equivelents
+UI Components
 
-UITextView => Potion::TextView
+```ruby
+  Label = Android::Widget::TextView
+  TextView = Android::Widget::TextView
+  EditText = Android::Widget::EditText
+  ImageView = Android::Widget::ImageView
+  Button = Android::Widget::Button
+  CalendarView = Android::Widget::CalendarView
+  Toast = Android::Widget::Toast
+  ListView = Android::Widget::ListView
+```
+
+Use Potion::<thing> where <thing> is one of the things before = up there to get your components for #append.

@@ -72,3 +72,12 @@ Use Moran. It comes with BluePotion.
     # if you need to generate JSON use Moran.generate
 
 ```
+
+**RedAlert**
+
+RedAlert is an iOS RubyMotion Gem by Gant Laborde (@GantMan). A similar interface is supported in BluePotion.
+
+```ruby
+  rmq.app.alert(title: "Title", message: "Message")
+  # still researching
+```

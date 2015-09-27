@@ -101,3 +101,7 @@ RedAlert is an iOS RubyMotion Gem by Gant Laborde (@GantMan). A similar interfac
     end
 
 ```
+
+***Internal Database**
+
+You will use the internal SQLite database (I hope.) Currently this isn't working well for me. I'm looking into it. The hope is to have something like CoreDataQuery but for Android. If I can get past the current issue there's nothing stopping it. There is are no Android RubyMotion SQLite gems right now unfortunately.

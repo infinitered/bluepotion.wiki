@@ -84,7 +84,7 @@ Volleywrap is a wrapper around Google's Volley HTTP library.
 
 You may be used to AFMotion's automatic handling of JSON. We don't have it on Android (yet).
 
-Use Moran (by Darin Wilson). It comes with BluePotion.
+Use Moran. It comes with BluePotion.
 
 ```ruby
 
@@ -100,7 +100,7 @@ Use Moran (by Darin Wilson). It comes with BluePotion.
 
 **RedAlert**
 
-RedAlert is an iOS RubyMotion Gem by Gant Laborde (@GantMan). A similar interface is supported in BluePotion.
+RedAlert is an iOS RubyMotion Gem for generating dialog alerts. A similar interface is supported in BluePotion.
 
 ```ruby
   rmq.app.alert(title: "Title", message: "Message")
